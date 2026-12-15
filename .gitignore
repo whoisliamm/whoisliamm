@@ -1,3 +1,17 @@
 preview/
 __pycache__/
 .venv/
+
+# Rahasia, dependensi, dan setelan lokal: jangan pernah di-commit
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+credentials*.json
+service-account*.json
+*.pem
+*.key
+node_modules/
+.claude/settings.local.json
